@@ -5,5 +5,5 @@
 
 ## Transformations
 * [[Definitions of Transformations]]
-* [[How Transformations Work (in progress)]]
+* [[How Transformations Work]] (in progress)
 * [[Examples]]
