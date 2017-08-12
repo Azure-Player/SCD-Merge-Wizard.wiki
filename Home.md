@@ -1,1 +1,1 @@
-Welcome to the SCD-Merge-Wizard wiki!
+[[SCD Merge Wizard Documentation]]
