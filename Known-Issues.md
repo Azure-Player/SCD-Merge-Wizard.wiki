@@ -1,4 +1,4 @@
-This page will provide information about known issues either with SCD Merge Wizard or SQL Server itself. If you experience some other issues, please report it to me by sending an Email to kamil@nowinski.net so I can place it here for other people.
+This page will provide information about known issues either with SCD Merge Wizard or SQL Server itself. If you experience some other issues, please report it to me by sending an Email to kamil@sqlplayer.net so I can place it here for other people.
 
 # MERGE statement and Foreign Key
 
