@@ -1,3 +1,5 @@
+# Introduction to SCD Merge Wizard?
+
 **SCD Merge Wizard** or fully named **Slowly Changing Dimension Merge Wizard** is an application which will help you generate T-SQL statement for merging data from two tables into one table in minutes. At the end, generated T-SQL statement can be used to replace Microsoft's SSIS Slowly Changing Dimension component.
 
 If you are working on Business Intelligance (BI) systems, than you probably spent a lot of time dealing with [Microsoft's Slowly Changing Dimension component](http://msdn.microsoft.com/en-us/library/ms141715.aspx) in SSIS. As you may noticed, this component works very slow for larger data sets and/or tables with large number of columns. Microsoft knows about [this problem](http://connect.microsoft.com/SQLServer/feedback/details/632052/ssis-slowly-changing-dimension-scd-component-performance-unusably-slow), but obviously they don't want to upgrade SCD component.
